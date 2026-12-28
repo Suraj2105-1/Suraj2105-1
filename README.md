@@ -3,7 +3,16 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>I'm Suraj, a B.Tech Mathematics & Computing student (class of 2027) from Bengaluru. I build projects with Python, FastAPI, React and LLM APIs, and I care about testing that their output is correct.
+
+What I've worked on
+
+AegisTrace: an AI-powered analyzer that finds exposed endpoints and weak configurations on IoT web interfaces.
+ZYPHER: an offline platform that inventories cryptographic assets to help plan post-quantum migration.
+SovereignVault: an identity verification framework using zero-knowledge proofs.
+COLIBRI: an open-source contribution to a C engine that runs large LLMs on CPU.
+
+Tech I use: Python, JavaScript, SQL, FastAPI, React, PostgreSQL, Docker and GitHub Actions..</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
